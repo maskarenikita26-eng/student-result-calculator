@@ -1,2 +1,2 @@
 # student-result-calculator
-simple python project fpr calculating student result
+simple python project for calculating student result
